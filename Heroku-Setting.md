@@ -1,0 +1,1 @@
+[[https://github.com/JadenAhn/jQueryControlsExample/blob/master/images/heroku.png|alt=Heroku Setting]]
